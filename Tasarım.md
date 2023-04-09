@@ -1,0 +1,35 @@
+<h2 style="color: rgb(0, 0, 0); margin: 1em 0px 0.25em; padding: 0px; overflow: hidden; border-bottom: 1px solid rgb(162, 169, 177); font-size: 1.5em; font-weight: normal; font-family: &quot;Linux Libertine&quot;, Georgia, Times, serif; line-height: 1.375; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="mw-headline" id="Dosya_ile_ilgili_açıklama">Dosya ile ilgili açıklama</span><span class="mw-editsection" style="font-family: sans-serif; user-select: none; font-size: small; font-weight: normal; margin-left: 1em; vertical-align: baseline; line-height: 0; unicode-bidi: isolate; margin-right: 0px;"><span class="mw-editsection-bracket" style="margin-right: 0.25em; color: rgb(84, 89, 93);">[</span><a href="https://tr.wikipedia.org/w/index.php?title=Dosya:Apple_Hesap_makinesi_Calculator-icon.png&amp;veaction=edit&amp;section=1" class="mw-editsection-visualeditor" title="Değiştirilen bölüm: Dosya ile ilgili açıklama" style="text-decoration: none; color: rgb(51, 102, 204); background: none; overflow-wrap: break-word; white-space: nowrap;">değiştir</a><span class="mw-editsection-divider" style="color: rgb(84, 89, 93);"><span> </span>|<span> </span></span><a href="https://tr.wikipedia.org/w/index.php?title=Dosya:Apple_Hesap_makinesi_Calculator-icon.png&amp;action=edit&amp;section=1" title="Değiştirilen bölüm: Dosya ile ilgili açıklama" style="text-decoration: none; color: rgb(51, 102, 204); background: none; overflow-wrap: break-word; white-space: nowrap;">kaynağı değiştir</a><span class="mw-editsection-bracket" style="margin-left: 0.25em; color: rgb(84, 89, 93);">]</span></span></h2><h2 style="color: rgb(0, 0, 0); margin: 1em 0px 0.25em; padding: 0px; overflow: hidden; border-bottom: 1px solid rgb(162, 169, 177); font-size: 1.5em; font-weight: normal; font-family: &quot;Linux Libertine&quot;, Georgia, Times, serif; line-height: 1.375; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span id="Apple_Hesap_makinesi_adl.C4.B1_maddedeki_adil_kullan.C4.B1m_gerek.C3.A7esi"></span><span class="mw-headline" id="Apple_Hesap_makinesi_adlı_maddedeki_adil_kullanım_gerekçesi"><i><a href="https://tr.wikipedia.org/wiki/Apple_Hesap_makinesi" title="Apple Hesap makinesi" style="text-decoration: none; color: rgb(51, 102, 204); background: none; overflow-wrap: break-word;">Apple Hesap makinesi</a></i><span> </span>adlı maddedeki adil kullanım gerekçesi</span><span class="mw-editsection" style="font-family: sans-serif; user-select: none; font-size: small; font-weight: normal; margin-left: 1em; vertical-align: baseline; line-height: 0; unicode-bidi: isolate; margin-right: 0px;"><span class="mw-editsection-bracket" style="margin-right: 0.25em; color: rgb(84, 89, 93);">[</span><a href="https://tr.wikipedia.org/w/index.php?title=Dosya:Apple_Hesap_makinesi_Calculator-icon.png&amp;veaction=edit&amp;section=2" class="mw-editsection-visualeditor" title="Değiştirilen bölüm: Apple Hesap makinesi adlı maddedeki adil kullanım gerekçesi" style="text-decoration: none; color: rgb(51, 102, 204); background: none; overflow-wrap: break-word; white-space: nowrap;">değiştir</a><span class="mw-editsection-divider" style="color: rgb(84, 89, 93);"><span> </span>|<span> </span></span><a href="https://tr.wikipedia.org/w/index.php?title=Dosya:Apple_Hesap_makinesi_Calculator-icon.png&amp;action=edit&amp;section=2" title="Değiştirilen bölüm: Apple Hesap makinesi adlı maddedeki adil kullanım gerekçesi" style="text-decoration: none; color: rgb(51, 102, 204); background: none; overflow-wrap: break-word; white-space: nowrap;">kaynağı değiştir</a><span class="mw-editsection-bracket" style="margin-left: 0.25em; color: rgb(84, 89, 93);">]</span></span></h2>
+
+Dosyanın Apple Hesap makinesi maddesindeki adil kullanım gerekçesi
+--
+Bu resim Apple Hesap makinesi adlı maddede bahsi geçen konu için bir logo resmidir ve telif hakları ya bahsi geçen veya ürünü üreten kuruma ya da resmin orijinal yaratıcısına aittir.
+http://www.iconarchive.com/show/sevenesque-icons-by-tristan-edwards/Calculator-icon.html
+Apple Hesap makinesi
+Logonun tamamı kullanılmıştır, çünkü: bu logo tasarımı bir kurumun veya ürünün simgesidir ve o kurum veya ürünü tanımlamak için resmin tamamının görüntülenmesine gereksinim vardır. Bu sayede yanlış anlaşılmaların da önüne geçilmektedir.
+Resim konusunu anlatabilecek düzeyde yeterli ve telif hakkı sahibinin haklarını zedelemeyecek oranda düşük çözünürlüğe sahiptir.
+Bir logo görüntüsü olduğu için, telifsiz bir eşiyle değiştirilebilmesi olanaksızdır. Aynı materyalin tüm resimleri telifli olacaktır ve orijinalinden alınmamış kopyaları maddede bahsi geçen konuyu betimlemekte etkili olamayacaktır.
+Bu logo görüntüsünün ilgili maddedeki kullanımı Vikipedi Adil Kullanım Gerekçelendirme Yönergesine uygun olarak yapılmıştır ve yukarıda belirtildiği gibi, adil kullanım şartlarına uyduğu düşünülmektedir.
+
+Dosya ile ilgili açıklama
+Apple Hesap makinesi adlı maddedeki adil kullanım gerekçesi
+Dosyanın Apple Hesap makinesi maddesindeki adil kullanım gerekçesi
+Açıklama	
+Bu resim Apple Hesap makinesi adlı maddede bahsi geçen konu için bir logo resmidir ve telif hakları ya bahsi geçen veya ürünü üreten kuruma ya da resmin orijinal yaratıcısına aittir.
+
+Kaynak	
+http://www.iconarchive.com/show/sevenesque-icons-by-tristan-edwards/Calculator-icon.html
+
+Madde	
+Apple Hesap makinesi
+
+Kullanılan miktar	
+Logonun tamamı kullanılmıştır, çünkü: bu logo tasarımı bir kurumun veya ürünün simgesidir ve o kurum veya ürünü tanımlamak için resmin tamamının görüntülenmesine gereksinim vardır. Bu sayede yanlış anlaşılmaların da önüne geçilmektedir.
+
+Düşük çözünürlük?	
+Resim konusunu anlatabilecek düzeyde yeterli ve telif hakkı sahibinin haklarını zedelemeyecek oranda düşük çözünürlüğe sahiptir.
+
+Değiştirilebilirlik?	
+Bir logo görüntüsü olduğu için, telifsiz bir eşiyle [değiştir](https://tr.wikipedia.org/w/index.php?title=Dosya:Apple_Hesap_makinesi_Calculator-icon.png&veaction=edit&section=1)ilebilmesi olanaksızdır. Aynı materyalin tüm resimleri telifli olacaktır ve orijinalinden alınmamış kopyaları maddede bahsi geçen konuyu betimlemekte etkili olamayacaktır.
+
+Vikipedi kurallarına uyum?	
+Bu logo görüntüsünün ilgili maddedeki kullanımı [Vikipedi Adil Kullanım Gerekçelendirme Yönergesine](https://tr.wikipedia.org/wiki/Vikipedi:AKGY) uygun olarak yapılmıştır ve yukarıda belirtildiği gibi, [adil kullanım](https://tr.wikipedia.org/wiki/Adil_kullan%C4%B1m) şartlarına uyduğu düşünülmektedir.
